@@ -1,0 +1,41 @@
+{
+  "distancias_desde_gateway_m": {
+    "1": 0.0,
+    "2": 395.6,
+    "3": 389.1,
+    "4": 395.6,
+    "5": 790.4,
+    "6": 783.7,
+    "7": 790.4,
+    "8": 1195.7,
+    "9": 1202.5
+  },
+  "escenario_A_24GHz": {
+    "paquetes_enviados": 2880,
+    "paquetes_entregados": 1707,
+    "pdr_global_pct": 59.27,
+    "pdr_por_capa_pct": {
+      "1": 75.46,
+      "2": 54.72,
+      "3": 41.81
+    },
+    "colisiones_totales": 8329,
+    "corriente_promedio_ma": 2.702,
+    "corriente_max_relay_ma": 3.591,
+    "corriente_periferico_ma": 3.577
+  },
+  "escenario_B_915MHz": {
+    "paquetes_enviados": 2880,
+    "paquetes_entregados": 2879,
+    "pdr_global_pct": 99.97,
+    "pdr_por_capa_pct": {
+      "1": 100.0,
+      "2": 100.0,
+      "3": 99.86
+    },
+    "colisiones_totales": 498,
+    "corriente_promedio_ma": 0.094,
+    "corriente_max_relay_ma": 0.118,
+    "corriente_periferico_ma": 0.069
+  }
+}

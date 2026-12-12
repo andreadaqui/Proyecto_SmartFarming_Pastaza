@@ -1,0 +1,15 @@
+Radio Module of sensor 1
+------------------------------------------
+current_radio_name:radio_zigbee
+radio_standard:ZIGBEE
+radio_my:1
+radio_channel:11
+radio_network_id:1
+radio_radius:450.0
+radio_etx:8.7e-05
+radio_erx:6.15e-05
+radio_esleep:3e-09
+radio_elisten:6.15e-05
+radio_data_rate:250000
+conso_tx_model:Classical (Tx)
+conso_rx_model:Classical (Rx)

@@ -1,0 +1,15 @@
+Radio Module of sensor 11
+------------------------------------------
+current_radio_name:radio_wifi
+radio_standard:WIFI
+radio_my:11
+radio_channel:1
+radio_network_id:1
+radio_radius:480.0
+radio_etx:0.00018
+radio_erx:0.00012
+radio_esleep:1e-06
+radio_elisten:0.00012
+radio_data_rate:11000000
+conso_tx_model:Classical (Tx)
+conso_rx_model:Classical (Rx)

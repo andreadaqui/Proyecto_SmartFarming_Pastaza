@@ -1,0 +1,17 @@
+Radio Module of sensor 4
+------------------------------------------
+current_radio_name:radio_subghz
+radio_standard:LORA
+radio_my:4
+radio_channel:1
+radio_network_id:1
+radio_radius:650.0
+radio_etx:4.02e-05
+radio_erx:1.65e-05
+radio_esleep:2.1e-09
+radio_elisten:1.65e-05
+radio_data_rate:40000
+spreading_factor:7
+code_rate:1
+conso_tx_model:Classical (Tx)
+conso_rx_model:Classical (Rx)

@@ -1,0 +1,112 @@
+===========================
+Initialization
+======================================================
+START SIMULATION
+======================================================
+
+----------------------------------------------------------------------------
+Time : 0.0
+Min (milliseconds) : 0.0
+S1 SET rx_count=0
+S1 ATGET ID.
+S2 ATGET ID.
+S3 ATGET ID.
+S4 ATGET ID.
+S5 ATGET ID.
+S6 ATGET ID.
+S7 ATGET ID.
+S8 ATGET ID.
+S9 ATGET ID.
+
+----------------------------------------------------------------------------
+Time : 0.0033333333333333335
+Min (milliseconds) : 0.0033333333333333335
+S1 PRINT [print, Gateway_TIC_Activo]
+S1 Starts the loop section.
+S1 is waiting for data ...
+S1 is reading from its buffer "" and puts it in pkt
+S1 Buffer empty, exit waiting.
+S1 READ : pkt = ""
+S2 SET nexthop=1
+S2 SET ciclo=0
+S2 SET tx_count=0
+S2 Starts the loop section.
+S2 is waiting for data ...
+S2 is reading from its buffer "" and puts it in pkt
+S2 Buffer empty, exit waiting.
+S2 READ : pkt = ""
+S3 SET nexthop=1
+S3 SET ciclo=0
+S3 SET tx_count=0
+S3 Starts the loop section.
+S3 is waiting for data ...
+S3 is reading from its buffer "" and puts it in pkt
+S3 Buffer empty, exit waiting.
+S3 READ : pkt = ""
+S4 SET nexthop=1
+S4 SET ciclo=0
+S4 SET tx_count=0
+S4 Starts the loop section.
+S4 is waiting for data ...
+S4 is reading from its buffer "" and puts it in pkt
+S4 Buffer empty, exit waiting.
+S4 READ : pkt = ""
+S5 SET nexthop=2
+S5 SET ciclo=0
+S5 SET tx_count=0
+S5 Starts the loop section.
+S5 is waiting for data ...
+S5 is reading from its buffer "" and puts it in pkt
+S5 Buffer empty, exit waiting.
+S5 READ : pkt = ""
+S6 SET nexthop=3
+S6 SET ciclo=0
+S6 SET tx_count=0
+S6 Starts the loop section.
+S6 is waiting for data ...
+S6 is reading from its buffer "" and puts it in pkt
+S6 Buffer empty, exit waiting.
+S6 READ : pkt = ""
+S7 SET nexthop=4
+S7 SET ciclo=0
+S7 SET tx_count=0
+S7 Starts the loop section.
+S7 is waiting for data ...
+S7 is reading from its buffer "" and puts it in pkt
+S7 Buffer empty, exit waiting.
+S7 READ : pkt = ""
+S8 SET nexthop=5
+S8 SET tx_count=0
+S8 Starts the loop section.
+S8 MARK
+S8 READ SENSOR: X
+S8 RANDB: 68 95
+S8 RANDB: 22 32
+S8 DATA Creation:8#1#88#27
+S8 is writing the message : "8#1#88#27" in its buffer.
+S9 SET nexthop=7
+S9 SET tx_count=0
+S9 Starts the loop section.
+S9 MARK
+S9 READ SENSOR: X
+S9 RANDB: 68 95
+S9 RANDB: 22 32
+S9 DATA Creation:9#1#68#25
+S9 is writing the message : "9#1#68#25" in its buffer.
+
+----------------------------------------------------------------------------
+Time : 0.0033333333333333335
+Min (milliseconds) : 7.2E-20
+S8 is listening to the channel
+S8 the channel is not free, wait for 0.231710689514235ms.
+S9 is listening to the channel
+S9 the channel is not free, wait for 0.31450729227976393ms.
+
+----------------------------------------------------------------------------
+Time : 0.23504402284756834
+Min (milliseconds) : 0.231710689514235
+S8 is listening to the channel
+S8 the channel is free.
+S8 starts sending the message : "8#1#88#27".
+S8 has finished sending the message : "8#1#88#27" to the node: 
+S5 (radio: radio_subghz) is receiving the message : "8#1#88#27" in its buffer.

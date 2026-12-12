@@ -1,0 +1,44 @@
+{
+  "bloque1": {
+    "clean_channels_802154": [
+      15,
+      20,
+      25,
+      26
+    ],
+    "clean_freqs_mhz": [
+      2425,
+      2450,
+      2475,
+      2480
+    ],
+    "duty_cycle_clean_pct": 0.2,
+    "duty_cycle_saturated_pct": 21.95,
+    "i_avg_clean_ma": 0.0488,
+    "i_avg_saturated_ma": 4.5388,
+    "battery_days_clean": 1707.7,
+    "battery_days_saturated": 18.4
+  },
+  "bloque2": {
+    "distance_m": 1200.0,
+    "lambda_24_m": 0.1249,
+    "lambda_915_m": 0.3276,
+    "fspl_24_db": 101.64,
+    "fspl_915_db": 93.26,
+    "delta_fspl_db": 8.38,
+    "fresnel_r1_24_m": 6.12,
+    "fresnel_r1_915_m": 9.91,
+    "fresnel_60_24_m": 3.67,
+    "fresnel_60_915_m": 5.95,
+    "weissberger_100m_24_db": 25.58,
+    "weissberger_100m_915_db": 19.45,
+    "foliage_wet_total_24_db": 29.08,
+    "foliage_wet_total_915_db": 20.65,
+    "prx_24_dbm": -121.91,
+    "prx_915_eq_dbm": -105.11,
+    "prx_915_std_dbm": -99.61,
+    "margin_24_db": -21.91,
+    "margin_915_eq_db": 4.89,
+    "margin_915_std_db": 10.39
+  }
+}
